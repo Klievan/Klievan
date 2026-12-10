@@ -1,0 +1,11 @@
+{
+  "name": "github-profile-readme",
+  "private": true,
+  "description": "Ivan's GitHub profile README plus local preview tooling",
+  "dependencies": {
+    "badge-maker": "^6.0.0",
+    "github-markdown-css": "^5.9.0",
+    "marked": "^18.4.1",
+    "simple-icons": "^16.40.0"
+  }
+}
